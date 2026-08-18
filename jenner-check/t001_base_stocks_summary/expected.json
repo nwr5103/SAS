@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T23:49:00Z",
+  "_captured_run_id": "r_c3d4784431f64b5d93a33dc0a8a3b509",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 100 rows from sashelp.stocks.",
+    "NOTE: PROC CONTENTS completed: 100 observations, 8 variables",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC PRINT completed: 100 observations printed, 2 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

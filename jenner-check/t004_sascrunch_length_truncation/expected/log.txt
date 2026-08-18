@@ -1,0 +1,48 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA Profile
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote Profile (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Enrol
+
+
+NOTE: Read 3 rows from Profile.
+NOTE: Wrote Enrol (2 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA test
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote test (3 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA Profile2
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 3 rows from DATALINES.
+NOTE: Wrote Profile2 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=Profile
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: PROC PRINT data=Enrol
+
+NOTE: PROC PRINT completed: 2 observations printed, 3 variables
+NOTE: PROC PRINT data=test
+
+NOTE: PROC PRINT completed: 3 observations printed, 2 variables
+NOTE: PROC PRINT data=Profile2
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables

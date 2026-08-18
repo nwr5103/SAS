@@ -1,0 +1,89 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA IBM
+
+
+NOTE: Read 100 rows from sashelp.stocks.
+NOTE: Wrote IBM (100 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=IBM
+
+NOTE: Read 100 rows from IBM.
+NOTE: Wrote IBM (100 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SORT data=IBM
+
+NOTE: Read 100 rows from IBM.
+NOTE: Wrote IBM (100 rows, 8 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC CONTENTS data=ibm
+
+NOTE: PROC CONTENTS completed: 100 observations, 8 variables
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+NOTE: PROC CORR data=ibm
+
+NOTE: DATA max_volume
+
+
+NOTE: Read 0 rows from ibm.
+NOTE: Wrote max_volume (0 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=ibm
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: DATA high_close
+
+
+NOTE: Read 100 rows from ibm.
+NOTE: Wrote high_close (100 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=high_close
+
+NOTE: PROC PRINT completed: 100 observations printed, 2 variables
+NOTE: DATA natalie
+
+
+NOTE: Read 100 rows from ibm.
+NOTE: Wrote natalie (100 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=natalie
+
+NOTE: PROC PRINT completed: 100 observations printed, 3 variables
+NOTE: DATA popular_stock
+
+
+NOTE: Read 100 rows from ibm.
+NOTE: Wrote popular_stock (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA volume_stock
+
+
+NOTE: Read 100 rows from ibm.
+NOTE: Wrote volume_stock (100 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

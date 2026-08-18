@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_project1_log1px_transform",
+  "source_file": "PROJECT1.sas",
+  "source_blob_sha": "c4f0d091ea414c69931b6c7c2b01ca2f1cbfbec6",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "The case study's variable-transform step: 23 LOG1PX (log(x+1)) calls over skewed count/dollar credit-bureau fields, followed by a DROP step removing the untransformed originals. Original reads target.credit via a hardcoded LIBNAME (/home/u45131587/PROJECT); substituted with target pointed at WORK and target.credit seeded via DATALINES with 5 rows covering the columns this step reads, including a zero-valued CollectCnt on row 1/3 so LOG1PX's log(x+1) behavior at x=0 (correctly yields 0) is exercised. LOG1PX call list, variable names, and DROP list are unmodified."
+}

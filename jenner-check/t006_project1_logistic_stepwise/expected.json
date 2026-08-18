@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T00:20:00Z",
+  "_captured_run_id": "r_2d2ca9b4e7ae4483952ee5cdb24f5a8b",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC LOGISTIC data=target.training",
+    "NOTE: Output dataset pred written with 24 observations.",
+    "NOTE: OUTEST dataset betas written.",
+    "NOTE: Wrote target.training (24 rows, 30 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

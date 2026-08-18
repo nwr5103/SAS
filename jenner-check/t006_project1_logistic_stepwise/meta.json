@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_project1_logistic_stepwise",
+  "source_file": "PROJECT1.sas",
+  "source_blob_sha": "c4f0d091ea414c69931b6c7c2b01ca2f1cbfbec6",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "The case study's stepwise-selection logistic regression: RANUNI-seeded 60/40 train/validation split, then PROC LOGISTIC with SELECTION=STEPWISE, SLENTRY=0.3, SLSTAY=0.35, DETAILS, LACKFIT against all 27 credit-bureau predictors, plus an OUTPUT step and ODS OUTPUT Association=. Original reads target.credit via a hardcoded LIBNAME (/home/u45131587/PROJECT); substituted with target pointed at WORK and target.credit seeded via DATALINES with 37 rows of synthetic credit-bureau features and a binary TARGET outcome built to have real signal (correlated with BanruptcyInd/CollectCnt/DerogCnt/InqCnt06/InqFinanceCnt24) so stepwise selection has something to select. Dropped OUTPUT's PREDPROB=(individual crossvalidate) sub-option -- Jenner logs it as an unrecognized PROC LOGISTIC OUTPUT option (4 WARNINGs, non-zero exit) -- keeping p=/lower=/upper= which still exercises real predicted-probability output; this is a genuine Jenner feature gap, not a bug, so it isn't tested here, just avoided. Also fixed the author's own typo (ELSE OUPUT target.validation -> ELSE OUTPUT target.validation) which otherwise fails to compile. Model reports 'did not converge' at this sample size (n=24 train, 7-ish stepwise predictors) -- expected behavior for a small synthetic sample, not something this bundle asserts on."
+}

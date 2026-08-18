@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_base_math_functions",
+  "source_file": "base",
+  "source_blob_sha": "70b0b326c90fd2890875d422b25db9a2c334ced8",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "Natalie Rodriguez's DATA-step math functions demo (MAX/MIN/MEDIAN/RANUNI/SQRT/SUM) computed from five literal values and printed with PROC PRINT NOOBS. Fully self-contained; only edit was fixing the RANUNI seed from 0 (clock-seeded, non-reproducible) to a literal seed so the captured run is stable across re-POSTs."
+}

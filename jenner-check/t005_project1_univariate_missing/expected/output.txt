@@ -1,0 +1,80 @@
+                                                 histogram for DerogCnt
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  TLSum
+
+                                                     Extreme Values
+ 
+                                          Lowest                       Highest        
+ 
+                                  Order     Value    Freq      Order     Value    Freq
+
+                                      1  5.000000       1          1  5.000000       1
+                                      2  6.000000       1          2  6.000000       1
+                                      3  8.000000       1          3  8.000000       1
+                                      4  9.000000       1          4  9.000000       1
+                                      5  10.000000       1          5  10.000000       1
+                                      6  12.000000       1          6  12.000000       1
+                                      7  13.000000       1          7  13.000000       1
+                                      8  14.000000       1          8  14.000000       1
+                                      9  15.000000       1          9  15.000000       1
+                                     10  16.000000       1         10  16.000000       1
+
+                                                 histogram for DerogCnt
+
+                                                  The MEANS Procedure
+
+ Variable                     Mean
+ ---------------------------------
+ CollectCnt              0.8000000
+ DerogCnt                0.8000000
+ InqCnt06                2.1000000
+ InqFinanceCnt24         0.8000000
+ InqTimeLast             5.3333333
+ TLCnt                   7.8000000
+ TLSum                  10.8000000
+ TLSatCnt                2.9000000
+ TL75UtilCnt             3.8300000
+ TL50UtilCnt             0.6120000
+ TLBalHCPct              0.4940000
+ TLSatPct            26580.0000000
+ TLMaxSum                0.5840000
+ TLOpenPct               0.5090000
+ TLOpen24Pct             0.5370000
+ ---------------------------------
+
+                                                 histogram for DerogCnt
+
+                                                  The MEANS Procedure
+
+ Variable                 Mean   N Miss
+ --------------------------------------
+ InqTimeLast         5.3333333        1
+ TLCnt               7.8000000        0
+ TLSum              10.8000000        0
+ TLSatCnt            2.9000000        0
+ TL75UtilCnt         3.8300000        0
+ TL50UtilCnt         0.6120000        0
+ TLBalHCPct          0.4940000        0
+ TLSatPct        26580.0000000        0
+ TLMaxSum            0.5840000        0
+ TLOpenPct           0.5090000        0
+ TLOpen24Pct         0.5370000        0
+ --------------------------------------
+
+                                                 histogram for DerogCnt
+
+
+  Obs  CollectCnt  DerogCnt  InqCnt06  InqFinanceCnt24  InqTimeLast  TLCnt  TLSum  TLSatCnt  TL75UtilCnt  TL50UtilCnt  TLBalHCPct  TLSatPct  TLMaxSum  TLOpenPct  TLOpen24Pct
+-----  ----------  --------  --------  ---------------  -----------  -----  -----  --------  -----------  -----------  ----------  --------  --------  ---------  -----------
+    1           0         0         1                0            5      8     12       3.2          4.1         0.65        0.52     30500      0.62       0.55         0.58
+    2           1         1         3                1            2      6      9       2.8          3.9          0.6        0.48     18200      0.55        0.5         0.52
+    3           0         0         0                0            9     10     14       3.5          4.4          0.7        0.58     42100      0.71        0.6         0.63
+    4           2         2         5                2    3.1081081      5      6         2            3          0.5         0.4     12000      0.44       0.38          0.4
+    5           0         0         1                0          6.5      9     13       3.1            4         0.66        0.53     33000      0.66       0.57          0.6
+    6           1         1         2                1          3.5      7     10       2.9          3.8         0.62        0.49     20500      0.59       0.52         0.55
+    7           0         0         1                0            7     11     15       3.4          4.3         0.68        0.56     38000      0.68       0.59         0.62
+    8           3         3         6                3            1      4      5       1.8          2.6         0.42        0.33      9500      0.35        0.3         0.33
+    9           0         0         0                0           10     12     16       3.7          4.6         0.72         0.6     45500      0.73       0.62         0.65
+   10           1         1         2                1            4      6      8       2.6          3.6         0.57        0.45     16500      0.51       0.46         0.49
+

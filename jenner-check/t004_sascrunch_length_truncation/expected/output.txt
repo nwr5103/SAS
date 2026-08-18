@@ -1,0 +1,24 @@
+
+  Obs  Pat_ID  Enrol  Bscore
+-----  ------  -----  ------
+    1  P001    yes        99
+    2  P002    yes       101
+    3  p003    no        125
+
+  Obs  Pat_ID  Enrol  Bscore
+-----  ------  -----  ------
+    1  P001    yes        99
+    2  P002    yes       101
+
+  Obs         Name  Gender
+-----  -----------  ------
+    1  Christopher  Male
+    2  Elizabeth    Female
+    3  MacDonald    Male
+
+  Obs      Pat_ID  Enrol  Bscore
+-----  ----------  -----  ------
+    1  PAT3000001  yes        99
+    2  PAT3000002  yes       101
+    3  PAT3000003  no        125
+

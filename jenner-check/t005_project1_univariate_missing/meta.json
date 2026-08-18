@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_project1_univariate_missing",
+  "source_file": "PROJECT1.sas",
+  "source_blob_sha": "c4f0d091ea414c69931b6c7c2b01ca2f1cbfbec6",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "Step 2 of the credit-risk case study: PROC UNIVARIATE quality-check histograms, extreme-value diagnostics (ODS SELECT EXTREMEVALUES / NEXTRVAL), PROC MEANS with NMISS, and the author's flag-then-impute missing-value handling pattern. Original reads target.credit via a hardcoded LIBNAME (/home/u45131587/PROJECT) populated by PROC IMPORT of credit.csv; substituted with target pointed at WORK and target.credit seeded via DATALINES with the same 15 credit-bureau attribute columns the script reads (synthetic values, one deliberately missing InqTimeLast to exercise the imputation branch). Also changed the author's missing-value tests from comparing numeric variables to '' (character empty-string idiom applied to numeric fields) to the documented numeric-missing idiom '= .', since the numeric-vs-character comparison as originally written doesn't test what the script intends. Everything else -- variable names, PROC calls, options, the imputation/flag logic (including the author's own pre-existing bug at the TLOpen24Pct branch, which assigns the fill value to the flag column instead of the real variable, preserved as-is) -- is unmodified."
+}

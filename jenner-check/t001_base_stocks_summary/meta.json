@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_base_stocks_summary",
+  "source_file": "base",
+  "source_blob_sha": "70b0b326c90fd2890875d422b25db9a2c334ced8",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "Natalie Rodriguez's sashelp.stocks tour: sort/descending sort, PROC CONTENTS, PROC MEANS, PROC CORR, WHERE filter, PROC SQL select/group-by/where, PROC FREQ, PROC PRINT with KEEP/DROP, and IF/ELSE derived columns. Uses only sashelp.stocks (no path edits needed). Dropped the trailing macro-variable block (uses smart/curly quotes around &sysdate9 that don't parse as SAS string delimiters) as it is a separate, unrelated fragment appended after the main tour."
+}
