@@ -1,0 +1,30 @@
+NOTE: Option OBS changed to 100.
+NOTE: Library TARGET uses 1 concatenated paths.
+NOTE: DATA target.credit
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote target.credit (5 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA target.logcredit
+
+
+NOTE: Read 5 rows from target.credit.
+NOTE: Wrote target.logcredit (5 rows, 48 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA target.logcredit
+
+
+NOTE: Read 5 rows from target.logcredit.
+NOTE: Wrote target.logcredit (5 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=target.logcredit
+
+NOTE: PROC PRINT completed: 5 observations printed, 25 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_knn_fish_classifier",
+  "source_file": "KNN",
+  "source_blob_sha": "a79886a153f89e028a5ea29d76c12c62903d255a",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "K-nearest-neighbors fish species classifier (Bream vs Perch) built from scratch: PROC SQL computes pairwise Euclidean distance between every test/train pair, then a DATA step keeps each test fish's 3 nearest neighbors, and PROC FREQ tallies the majority-vote species and scores true-vs-predicted match. sashelp.fish is not available on Jenner (PROC CONTENTS on it errors 'Dataset not found', confirmed separately against sashelp.class which works) -- substituted inline DATALINES with real Fish Market dataset values for the same species/weight/height columns and Bream/Perch subset the script already filters to, including one missing Bream weight so the script's own missing-value imputation branch still exercises real logic. Also stripped a zero-width space (U+200B) before 'data combine;' that breaks parsing, and dropped the two PROC SGPLOT/ODS graphics blocks (visualization only, unrelated to the classifier)."
+}

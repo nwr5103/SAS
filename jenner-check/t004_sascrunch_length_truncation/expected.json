@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-17T23:59:00Z",
+  "_captured_run_id": "r_e256cefe536f4d12839e4004a0f916fc",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote Profile (3 rows, 3 columns).",
+    "NOTE: Wrote Enrol (2 rows, 3 columns).",
+    "NOTE: Wrote test (3 rows, 2 columns).",
+    "NOTE: Wrote Profile2 (3 rows, 3 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_sascrunch_length_truncation",
+  "source_file": "SASCRUNCH",
+  "source_blob_sha": "043dea7af79a34479568964d5c6fffb38e01e4b8",
+  "source_commit": "5d3712f8b80191fbe98fa944ee92827c870b0ca1",
+  "notes": "Sequence of self-taught refresher exercises: reading character fields with INPUT $ (Profile), subsetting with IF (Enrol), the 'DATA Truncation' example (Test) and its fix using a LENGTH statement ahead of INPUT (Profile2). All literal DATALINES, no path/libname edits. Note for reviewers: Jenner printed the Test dataset's Name values ('Christopher', 'Elizabeth', 'MacDonald') at full length rather than truncated to the SAS-documented 8-byte list-input default; expected.json pins Jenner's actual observed behavior (this run), not the textbook truncation the exercise is demonstrating -- flagged separately for engine follow-up, not asserted as fact in the PR."
+}
